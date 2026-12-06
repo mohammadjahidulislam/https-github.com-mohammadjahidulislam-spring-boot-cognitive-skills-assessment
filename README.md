@@ -425,3 +425,10 @@ public class ProductController {
 **Md Jahidul Islam** · `IT24018` · Mawlana Bhashani Science and Technology University
 
 </div>
+
+
+
+
+Turnitin :
+<img width="1668" height="287" alt="image" src="https://github.com/user-attachments/assets/4f49a44e-7039-497c-9201-fc6ad3b2957c" />
+
