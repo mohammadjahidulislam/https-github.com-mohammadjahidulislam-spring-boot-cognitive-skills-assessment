@@ -347,6 +347,10 @@ public List<String> getNames(String city) {
 | 3 | `create(User user)` has no `@RequestBody` | The JSON body is not deserialised, fields stay empty |
 | 4 | Field injection, `POST` returns `200` | Use constructor injection and `201 Created` |
 
+TurnItin:
+<img width="1668" height="287" alt="Screenshot 2026-12-06 120918" src="https://github.com/user-attachments/assets/deff8d91-dc88-4547-a5ae-213a1498be61" />
+
+
 ### ✅ The fix
 ```java
 @RestController
@@ -428,7 +432,4 @@ public class ProductController {
 
 
 
-
-Turnitin :
-<img width="1668" height="287" alt="image" src="https://github.com/user-attachments/assets/4f49a44e-7039-497c-9201-fc6ad3b2957c" />
 
